@@ -10,20 +10,21 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-Sorry I'm late — the barista wrote "good luck" on my cup instead of my name, so I sat down to figure out what she knew that I didn't.
+Sorry I'm late — a goose took the crosswalk, made eye contact, and slowed down like it paid taxes here.
 ```
 
-One line, 133 characters. `main.py` writes exactly that line to
+One line, 103 characters. `main.py` writes exactly that line to
 `/output/entry.txt` — no trailing newline, no second line — after
 checking it against the competition's own gate (UTF-8 text of 1–200
 characters, not only whitespace).
 
-## Why this line
+## Why this line (v2)
 
-A name on a cup is routine; "good luck" instead of a name is a
-warning from someone who has seen your morning before you have.
-The delay is not the coffee — it is sitting back down to work out
-what she knows. `CANDIDATES.md` holds the 25 candidates and the
-sliced head-to-head gate (funny excuse, unexpected, memorable,
-vivid, tight) that picked this one, plus the revision pass that
-cut the draft from 190 to 133 characters.
+v1 (a barista writing "good luck" instead of a name) fell from
+701/4669 to 1909/6148 between rounds: clever, but the delay was
+voluntary. v2 is an external blocker with a power move — a goose
+that takes the crosswalk, makes eye contact, and slows down like a
+taxpayer claiming residency. `CANDIDATES-V2.md` holds the 20 fresh
+candidates, the sliced head-to-head gate against v1 (funny excuse,
+unexpected, memorable, vivid, tight — in judge order), and the
+5-pass edit. `CANDIDATES.md` is the v1 record.
