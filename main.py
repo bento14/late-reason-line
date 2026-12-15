@@ -7,9 +7,11 @@ line would pass the competition's own gate (UTF-8 text of 1 to 200
 characters, not only whitespace) and dies loudly instead of shipping
 a line that would fail.
 
-The excuse is a mystery the speaker chose to sit with: a barista who
-writes "good luck" where a name belongs clearly knows something, and
-finding out what costs exactly as long as being late takes.
+v2: v1 (a barista writing "good luck" instead of a name) fell from
+701/4669 to 1909/6148 between rounds — clever, but the delay was
+voluntary. This excuse is an external blocker with a power move in
+it: a goose that takes the crosswalk, makes eye contact, and slows
+down like a taxpayer. You do not argue with a resident.
 """
 
 import os
@@ -17,20 +19,21 @@ import sys
 
 MAX_CHARS = 200
 
-# The line in its three beats: the confession, the message on the
-# cup, the sit-down. Revised from a 190-char draft: cut "stopped for
-# coffee" (the cup says it), "had to" (sitting is funnier as a
-# choice), "for a while" and "about my day" (the mystery is bigger
-# unscoped); em dash after "late" for the read-aloud pause, and the
-# sting lands last, on "didn't".
+# The line in its beats: confession, blocker, escalation, sting.
+# Revised from a 178-char draft: cut "I was stuck behind" ("took the
+# crosswalk" says it), "crossing the street in the", "looked right
+# at me and then it" -> "made eye contact, and", and "owned the
+# place and" (taxes claims ownership more funnily); em dash after
+# "late" for the read-aloud pause, sting last on "here".
 CONFESSION = "Sorry I'm late"
-MESSAGE = 'the barista wrote "good luck" on my cup instead of my name'
-SIT_DOWN = "so I sat down to figure out what she knew that I didn't."
+BLOCKER = "a goose took the crosswalk"
+ESCALATION = "made eye contact"
+STING = "slowed down like it paid taxes here."
 
 
 def build_line():
-    """Join the three beats into the single entry line."""
-    return "%s — %s, %s" % (CONFESSION, MESSAGE, SIT_DOWN)
+    """Join the beats into the single entry line."""
+    return "%s — %s, %s, and %s" % (CONFESSION, BLOCKER, ESCALATION, STING)
 
 
 def resolve_output_path():
